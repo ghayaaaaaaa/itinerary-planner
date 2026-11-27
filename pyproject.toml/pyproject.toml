@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ghaya-itinerary-planner"
+version = "0.1.0"
+description = "A transparent local activity-ranking demo"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+itinerary-planner = "itinerary_planner.cli:main"
+
+[tool.setuptools]
+packages = ["itinerary_planner"]
